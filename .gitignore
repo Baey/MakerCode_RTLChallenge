@@ -12,3 +12,8 @@ build/
 # Python / editor cruft
 __pycache__/
 *.pyc
+
+.dvt/
+*.wcfg
+*.dst
+*.log

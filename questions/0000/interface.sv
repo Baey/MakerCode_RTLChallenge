@@ -5,6 +5,7 @@ module adder #(
     input  wire [INPUT_WIDTH-1:0]              data_in_2,
     output wire [INPUT_WIDTH:0]                data_out
 );
-// your implementation here
+
+assign data_out = data_in_1 + data_in_2;
 
 endmodule
